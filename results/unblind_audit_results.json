@@ -1,0 +1,363 @@
+{
+  "run_utc": "2026-12-13T18:04:58.573037+00:00",
+  "model_a": {
+    "target_date": "2014-03-08",
+    "n_control_days": 20,
+    "gibs_scores": {
+      "MODIS_Terra_Thermal_Anomalies_All": {
+        "corridor": {
+          "target_count": 0,
+          "n_ctrl": 20,
+          "ctrl_mean": 0.0,
+          "ctrl_max": 0,
+          "lam_hat": 0.025,
+          "p_poisson": 1.0,
+          "p_emp": 1.0,
+          "detected": false
+        },
+        "bbox": {
+          "target_count": 0,
+          "n_ctrl": 20,
+          "ctrl_mean": 0.0,
+          "ctrl_max": 0,
+          "lam_hat": 0.025,
+          "p_poisson": 1.0,
+          "p_emp": 1.0,
+          "detected": false
+        },
+        "ctrl_corridor_sum": 0,
+        "ctrl_bbox_sum": 0
+      },
+      "MODIS_Aqua_Thermal_Anomalies_All": {
+        "corridor": {
+          "target_count": 0,
+          "n_ctrl": 20,
+          "ctrl_mean": 0.0,
+          "ctrl_max": 0,
+          "lam_hat": 0.025,
+          "p_poisson": 1.0,
+          "p_emp": 1.0,
+          "detected": false
+        },
+        "bbox": {
+          "target_count": 0,
+          "n_ctrl": 20,
+          "ctrl_mean": 0.0,
+          "ctrl_max": 0,
+          "lam_hat": 0.025,
+          "p_poisson": 1.0,
+          "p_emp": 1.0,
+          "detected": false
+        },
+        "ctrl_corridor_sum": 0,
+        "ctrl_bbox_sum": 0
+      },
+      "VIIRS_SNPP_Thermal_Anomalies_375m_All": {
+        "corridor": {
+          "target_count": 0,
+          "n_ctrl": 20,
+          "ctrl_mean": 0.0,
+          "ctrl_max": 0,
+          "lam_hat": 0.025,
+          "p_poisson": 1.0,
+          "p_emp": 1.0,
+          "detected": false
+        },
+        "bbox": {
+          "target_count": 0,
+          "n_ctrl": 20,
+          "ctrl_mean": 0.0,
+          "ctrl_max": 0,
+          "lam_hat": 0.025,
+          "p_poisson": 1.0,
+          "p_emp": 1.0,
+          "detected": false
+        },
+        "ctrl_corridor_sum": 0,
+        "ctrl_bbox_sum": 0
+      }
+    },
+    "cmr_march8": {
+      "MOD14": {
+        "n_bbox_granules": 10,
+        "n_corridor_granules": 8,
+        "n_corridor_00_03_utc": 0,
+        "min_lag_after_0019_min": 160.51666666666668,
+        "corridor_fire_pixels_sum": 13,
+        "corridor_mean_cloud_pct": 27.5,
+        "earliest_corridor_granules": [
+          {
+            "ur": "MOD14.A2014067.0300.061.2021248210852",
+            "start": "2014-03-08T03:00:00.000Z",
+            "end": "2014-03-08T03:05:00.000Z",
+            "fire_pixels": 7,
+            "cloud_cover": 14.0
+          },
+          {
+            "ur": "MOD14.A2014067.0305.061.2021248210841",
+            "start": "2014-03-08T03:05:00.000Z",
+            "end": "2014-03-08T03:10:00.000Z",
+            "fire_pixels": 0,
+            "cloud_cover": 56.0
+          },
+          {
+            "ur": "MOD14.A2014067.0440.061.2021248211132",
+            "start": "2014-03-08T04:40:00.000Z",
+            "end": "2014-03-08T04:45:00.000Z",
+            "fire_pixels": 0,
+            "cloud_cover": 19.0
+          },
+          {
+            "ur": "MOD14.A2014067.0445.061.2021248212054",
+            "start": "2014-03-08T04:45:00.000Z",
+            "end": "2014-03-08T04:50:00.000Z",
+            "fire_pixels": 0,
+            "cloud_cover": 73.0
+          }
+        ]
+      },
+      "MYD14": {
+        "n_bbox_granules": 10,
+        "n_corridor_granules": 7,
+        "n_corridor_00_03_utc": 0,
+        "min_lag_after_0019_min": 420.51666666666665,
+        "corridor_fire_pixels_sum": 0,
+        "corridor_mean_cloud_pct": 23.285714285714285,
+        "earliest_corridor_granules": [
+          {
+            "ur": "MYD14.A2014067.0720.061.2021248212644",
+            "start": "2014-03-08T07:20:00.000Z",
+            "end": "2014-03-08T07:25:00.000Z",
+            "fire_pixels": 0,
+            "cloud_cover": 51.0
+          },
+          {
+            "ur": "MYD14.A2014067.0725.061.2021248212627",
+            "start": "2014-03-08T07:25:00.000Z",
+            "end": "2014-03-08T07:30:00.000Z",
+            "fire_pixels": 0,
+            "cloud_cover": 20.0
+          },
+          {
+            "ur": "MYD14.A2014067.0900.061.2021248212800",
+            "start": "2014-03-08T09:00:00.000Z",
+            "end": "2014-03-08T09:05:00.000Z",
+            "fire_pixels": 0,
+            "cloud_cover": 42.0
+          },
+          {
+            "ur": "MYD14.A2014067.1820.061.2021248212151",
+            "start": "2014-03-08T18:20:00.000Z",
+            "end": "2014-03-08T18:25:00.000Z",
+            "fire_pixels": 0,
+            "cloud_cover": 1.0
+          }
+        ]
+      },
+      "VNP14IMG": {
+        "n_bbox_granules": 12,
+        "n_corridor_granules": 8,
+        "n_corridor_00_03_utc": 0,
+        "min_lag_after_0019_min": 328.51666666666665,
+        "corridor_fire_pixels_sum": 0,
+        "corridor_mean_cloud_pct": null,
+        "earliest_corridor_granules": [
+          {
+            "ur": "VNP14IMG.A2014067.0548.002.2024042235643",
+            "start": "2014-03-08T05:48:00.000Z",
+            "end": "2014-03-08T05:54:00.000Z",
+            "fire_pixels": null,
+            "cloud_cover": null
+          },
+          {
+            "ur": "VNP14IMG.A2014067.0724.002.2024042235640",
+            "start": "2014-03-08T07:24:00.000Z",
+            "end": "2014-03-08T07:30:00.000Z",
+            "fire_pixels": null,
+            "cloud_cover": null
+          },
+          {
+            "ur": "VNP14IMG.A2014067.0730.002.2024042235648",
+            "start": "2014-03-08T07:30:00.000Z",
+            "end": "2014-03-08T07:36:00.000Z",
+            "fire_pixels": null,
+            "cloud_cover": null
+          },
+          {
+            "ur": "VNP14IMG.A2014067.0906.002.2024042235621",
+            "start": "2014-03-08T09:06:00.000Z",
+            "end": "2014-03-08T09:12:00.000Z",
+            "fire_pixels": null,
+            "cloud_cover": null
+          }
+        ]
+      },
+      "VNP02DNB": {
+        "n_bbox_granules": 12,
+        "n_corridor_granules": 8,
+        "n_corridor_00_03_utc": 0,
+        "min_lag_after_0019_min": 328.51666666666665,
+        "corridor_fire_pixels_sum": 0,
+        "corridor_mean_cloud_pct": null,
+        "earliest_corridor_granules": [
+          {
+            "ur": "LAADS:5850834150",
+            "start": "2014-03-08T05:48:00.000Z",
+            "end": "2014-03-08T05:54:00.000Z",
+            "fire_pixels": null,
+            "cloud_cover": null
+          },
+          {
+            "ur": "LAADS:5850828631",
+            "start": "2014-03-08T07:24:00.000Z",
+            "end": "2014-03-08T07:30:00.000Z",
+            "fire_pixels": null,
+            "cloud_cover": null
+          },
+          {
+            "ur": "LAADS:5850829452",
+            "start": "2014-03-08T07:30:00.000Z",
+            "end": "2014-03-08T07:36:00.000Z",
+            "fire_pixels": null,
+            "cloud_cover": null
+          },
+          {
+            "ur": "LAADS:5850828948",
+            "start": "2014-03-08T09:06:00.000Z",
+            "end": "2014-03-08T09:12:00.000Z",
+            "fire_pixels": null,
+            "cloud_cover": null
+          }
+        ]
+      }
+    },
+    "min_overpass_lag_after_0019_min": 160.51666666666668,
+    "any_thermal_anomaly_detected": false
+  },
+  "model_b": {
+    "stac_element84_landsat8_mar8_23": {
+      "n_returned": 1,
+      "number_matched": 1,
+      "mean_cloud_cover": 93.89,
+      "sample_ids": [
+        "LC08_L2SR_136086_20140323_02_T2"
+      ]
+    },
+    "stac_planetary_computer_landsat8_mar8_23": {
+      "n_returned": 1,
+      "number_matched": 1,
+      "mean_cloud_cover": 93.89,
+      "sample_ids": [
+        "LC08_L2SR_136086_20140323_02_T2"
+      ]
+    },
+    "stac_planetary_computer_modis14A1_mar8_23": {
+      "n_returned": 36,
+      "number_matched": 36,
+      "mean_cloud_cover": null,
+      "sample_ids": [
+        "MYD14A1.A2014081.h28v11.061.2021251052322",
+        "MYD14A1.A2014081.h28v10.061.2021251052027",
+        "MYD14A1.A2014081.h27v12.061.2021251052106",
+        "MYD14A1.A2014081.h27v11.061.2021251051457",
+        "MYD14A1.A2014081.h27v10.061.2021251051303"
+      ]
+    },
+    "cmr_mar8_23_coverage": {
+      "mod14_corridor_granules": 110,
+      "myd14_corridor_granules": 108,
+      "mod06_corridor_granules": 110,
+      "mod14_mean_cloud_pct": 31.154545454545456,
+      "myd14_mean_cloud_pct": 29.76851851851852,
+      "mod06_ir_cloud_pct_mean": 84.32890909090908,
+      "mod06_ir_cloud_pct_median": 85.205
+    },
+    "physical_thresholds": {
+      "viirs_375m_min_fire_area_m2_at_1200K": 5.310210577683713,
+      "modis_1000m_min_fire_area_m2_at_1200K": 60.627254537477114,
+      "pleiades_0.5m_min_debris_area_m2_clean": 0.05122950819672131,
+      "pleiades_0.5m_min_debris_area_m2_glint": 0.3116169329046219,
+      "landsat8_30m_min_debris_area_m2_clean": 110.65573770491802,
+      "modis_250m_min_debris_area_m2_clean": 7684.426229508196,
+      "viirs_375m_min_debris_area_m2_clean": 17289.95901639344,
+      "b777_flaperon_3m2_snr_landsat8_30m": 0.13555555555555557,
+      "b777_flaperon_3m2_snr_modis_250m": 0.0019520000000000002,
+      "b777_flaperon_3m2_snr_pleiades_0.5m": 24.4
+    },
+    "mc_visibility_2000_trials": {
+      "actual_min_lag_min": 160.51666666666668,
+      "cloud_fraction_used": 0.8432890909090908,
+      "p_det_thermal_end_to_end_actual_lag": 0.0,
+      "p_det_thermal_counterfactual_zero_lag_viirs": 0.1415
+    }
+  },
+  "model_c": {
+    "source_citation": "Geoscience Australia Record 2017/13 (Minchin et al., 2017), Airbus Pleiades 1A (2014-03-23)",
+    "primary_source_note": "Official GA 2017/13 re-analysis cataloged 70 objects across 4 scenes (PHR_1..PHR_4): 12 Cat-5 'probably man-made' [1,0,2,9] and 28 Cat-4 'possibly man-made'; the earlier 122-object count was from the March 2014 CNES/Airbus quick-look.",
+    "scene_area_total_km2": 2000.0,
+    "density_all70_per_km2": 0.035,
+    "density_cat5_per_km2": 0.006,
+    "clustering_all70": {
+      "scene_counts": [
+        11,
+        12,
+        11,
+        36
+      ],
+      "n_total": 70,
+      "g_obs": 22.450391836754655,
+      "p_csr": 0.0009995002498750624,
+      "p_thomas": 0.6581709145427287,
+      "reject_both_nulls": false
+    },
+    "clustering_cat5_12": {
+      "scene_counts": [
+        1,
+        0,
+        2,
+        9
+      ],
+      "n_total": 12,
+      "g_obs": 15.955936186257098,
+      "p_csr": 0.0009995002498750624,
+      "p_thomas": 0.2698650674662669,
+      "reject_both_nulls": false
+    },
+    "thomas_null_sensitivity_cat5": {
+      "sigma_4km": {
+        "p_csr": 0.0024987506246876563,
+        "p_thomas": 0.48575712143928035
+      },
+      "sigma_8km": {
+        "p_csr": 0.0029985007496251873,
+        "p_thomas": 0.2768615692153923
+      },
+      "sigma_12km": {
+        "p_csr": 0.0024987506246876563,
+        "p_thomas": 0.12143928035982009
+      }
+    },
+    "drift_direct_orthogonal_to_7th_arc": {
+      "days_elapsed": 15.0,
+      "sigma_eddy_min_km": 11.384199576606166,
+      "sigma_eddy_max_km": 36.0,
+      "drift_min_km": 194.4,
+      "drift_max_km": 648.0,
+      "displacement_km": 121.36031305171036,
+      "implied_speed_ms": 0.09364221686088763,
+      "drift_consistent": false
+    },
+    "drift_csiro_280km_path": {
+      "days_elapsed": 15.0,
+      "sigma_eddy_min_km": 11.384199576606166,
+      "sigma_eddy_max_km": 36.0,
+      "drift_min_km": 194.4,
+      "drift_max_km": 648.0,
+      "displacement_km": 280.0,
+      "implied_speed_ms": 0.21604938271604937,
+      "drift_consistent": true
+    },
+    "optical_gsd_m": 0.5,
+    "min_shape_identifiable_length_m": 2.0
+  }
+}
