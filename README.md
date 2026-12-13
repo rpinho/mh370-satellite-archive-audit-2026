@@ -1,5 +1,7 @@
 # MH370 Public Satellite Archive Audit (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25164010.svg)](https://doi.org/10.5281/zenodo.25164010)
+
 > **Policy Notice:** This archival open-science repository is under a **social embargo** (no X/social media promotion or external outreach). See [`LAUNCH_FACTS.md`](LAUNCH_FACTS.md).
 
 A pre-registered, three-model audit of **public March 8–23, 2014 satellite archives** (NASA GIBS WMS, NASA CMR MODIS/VIIRS Level-2, Element84 & Microsoft Planetary Computer Landsat-8 STAC) and **Geoscience Australia Record 2017/13 Pleiades 1A** floating-object counts over the MH370 7th-arc corridor (`20°S–40°S, ±100 NM`), calibrated on **6,000 pre-unblinding synthetic trials** (`2,000` per model).
@@ -106,6 +108,14 @@ python -m pytest -v
 # 2. Verify bit-for-bit Model B & Model C replay against results/unblind_audit_results.json
 python -m src.run_unblind_audit --replay
 ```
+
+---
+
+## Citation
+
+If you use this code, data, or analysis, please cite the Zenodo archival release (see also [`CITATION.cff`](CITATION.cff)):
+
+> Pinho, R. (2026). *Pre-Registered Audit of Public March 8–23, 2014 Satellite Archives and Pleiades 1A Debris Clustering Along the MH370 7th Arc* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25164010 (Concept DOI: https://doi.org/10.5281/zenodo.25164009)
 
 ---
 

@@ -5,7 +5,8 @@
 
 ## Publication & Provenance
 - **Repository:** https://github.com/rpinho/mh370-satellite-archive-audit-2026
-- **Zenodo DOI:** *(minting in progress — updated upon publication)*
+- **Zenodo Version DOI:** `10.5281/zenodo.25164010` (https://doi.org/10.5281/zenodo.25164010)
+- **Zenodo Concept DOI:** `10.5281/zenodo.25164009` (https://doi.org/10.5281/zenodo.25164009)
 - **Author:** Ricardo Pinho (ORCID: `0009-0006-2744-2599`)
 - **AI-Assistance Disclosure:** Directed by Ricardo Pinho; analysis and independent blind CLEAN_ROOM refereeing (R1 & R2) performed by AI agents; numbers reproduced bit-for-bit from a fresh clone. Not externally peer-reviewed.
 - **Independent Blind Referee Verdict:** R2 **`VERDICT: ACCEPT`** (`11/11` pytest passed, live NASA GIBS/CMR verification, bit-for-bit Model B + Model C `--replay` fresh-clone reproducibility verified — see `REFEREE_R1.md` and `REFEREE_R2.md`).
